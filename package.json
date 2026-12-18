@@ -1,0 +1,18 @@
+{
+  "name": "kubegate",
+  "version": "1.0.0",
+  "description": "Block privileged Kubernetes pods, root Dockerfiles, missing probes, and RBAC hazards in CI.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://kubegate.borean.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/borean-dev/kubegate.git"
+  },
+  "bin": {
+    "kubegate": "src/cli.ts"
+  },
+  "scripts": {
+    "test": "bun test"
+  }
+}
